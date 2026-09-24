@@ -1,2 +1,2 @@
 # UI-Ux-Design
-FIgma Designs
+Figma Designs
